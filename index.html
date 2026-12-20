@@ -1,233 +1,61 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <!-- favicon -->
-        <link rel="icon" href="favicon.ico" sizes="32x32" type="image/png">
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Farah Daveau</title>
-        <link rel="stylesheet" href="styles3-home.css">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Farah Daveau</title>
+    <meta name="description" content="Farah Daveau — portfolio coming soon.">
+    <link rel="icon" href="favicon.ico" sizes="32x32" type="image/png">
 
-        <!-- Bootstrap CSS -->
-        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400&display=swap" rel="stylesheet">
 
-         <!-- Google Fonts -->
-        <link rel="preconnect" href="https://fonts.googleapis.com">
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Manrope:wght@200..800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
-        
-        <link href="https://fonts.googleapis.com/css2?family=Manrope&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
-    </head>
-
-    <body class="no-page-scroll">
-
-    <!-- NAVBAR -->
-        <nav class="navbar navbar-expand-lg sticky-top">
-            <div class="container-fluid">
-                <a class="navbar-brand" href="index.html"><img src="Resume-Logo.png" alt="FARAH DAVEAU" class="navbar-brand-img"></a>
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarText" aria-controls="navbarText" aria-expanded="false" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-                </button>
-            <div class="collapse navbar-collapse" id="navbarText">
-                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-                    <!-- <li class="nav-item">
-                    <a class="nav-link active" aria-current="page" href="projects.html">PROJECTS</a>
-                    </li> -->
-                    <!--  -->
-                    <li class="nav-item">
-                    <a class="nav-link" href="projects.html">PROJECTS</a>
-                    </li>
-                    <li class="nav-item">
-                    <a class="nav-link" href="about.html">ABOUT</a>
-                    </li>
-                </ul>
-            </div>
-            </div>
-        </nav>
-    
-    <!-- HERO SECTION -->
-    <!-- <div class="project-header">
-        <h1>PROJECTS</h1>
-        <p>My work lies at the intersection of <strong>architectural design and digital UI/UX</strong>. I use a leverage a variety of digital and physical ephemera to craft experiences which blend design cultures and technology.</p>
-    </div> -->
-
-    <!-- Projects Section (horizontal scroll carousel) -->
-    <section id="projects" class="projects-carousel-section">
-        <div class="projects-carousel-viewport">
-            <div class="projects-carousel-track">
-                <!-- Brise Lumiere -->
-                <a href="briselumiere.html" class="project-card-link">
-                    <div class="project-card carousel-card">
-                        <div class="project-content">
-                            <div class="project-heading-block">
-                                <h2>BRISE LUMIERE</h2>
-                                <p class="project-subtitle">Library Design | Boston, MA</p>
-                            </div>
-                            <div class="project-tags">
-                                <span class="tag">Facade Tectonics</span>
-                                <span class="tag">Structural Performance</span>
-                                <span class="tag">Sustainability</span>
-                            </div>
-                        </div>
-                        <div class="project-images">
-                            <img src="RENDERING INTERIOR 1.jpg" alt="Brise Lumiere Exterior">
-                        </div>
-                    </div>
-                </a>
-                
-                <!-- Aqua Nexus -->
-                <a href="aquanexus.html" class="project-card-link">
-                    <div class="project-card carousel-card">
-                        <div class="project-content">
-                            <div class="project-heading-block">
-                                <h2>AQUA NEXUS</h2>
-                                <p class="project-subtitle">Olympic Stadium | Pittsburgh, PA</p>
-                            </div>
-                            <div class="project-tags">
-                                <span class="tag">System Architecture Narrative</span>
-                                <span class="tag">Truss System Tectonics</span>
-                            </div>
-                        </div>
-                        <div class="project-images">
-                            <img src="aquanexus-rendering1.png" alt="Aqua Nexus">
-                        </div>
-                    </div>
-                </a>
-
-                <!-- Ciphering Materiality -->
-                <a href="cipheringmateriality.html" class="project-card-link">
-                    <div class="project-card carousel-card">
-                        <div class="project-content">
-                            <div class="project-heading-block">
-                                <h2>CIPHERING MATERIALITY</h2>
-                                <p class="project-subtitle">Inspired by Brickmakers in Nashik, India</p>
-                            </div>
-                            <div class="project-tags">
-                                <span class="tag">Material Exploration</span>
-                                <span class="tag">Rammed Earth + Plaster</span>
-                                <span class="tag">Sustainability</span>
-                            </div>
-                        </div>
-                        <div class="project-images">
-                            <img src="cipheringmateriality2.jpg" alt="Ciphering Materiality 1">
-                        </div>
-                    </div>
-                </a>
-
-
-                <!-- Professional Work -->
-                <a href="professionalwork.html" class="project-card-link">
-                    <div class="project-card carousel-card">
-                        <div class="project-content">
-                            <div class="project-heading-block">
-                                <h2>PROFESSIONAL WORK</h2>
-                                <p class="project-subtitle">Avantpropos Architectes + Veritas Design Group</p>
-                            </div>
-                            <div class="project-tags">
-                                <span class="tag">Technical Documentation</span>
-                                <span class="tag">3D Modelling</span>
-                            </div>
-                        </div>
-                        <div class="project-images">
-                            <img src="ProfeshWork 1.jpeg" alt="Professional Work 1">
-                        </div>
-                    </div>
-                </a>
-            </div>
-        </div>
-    </section>
-
-    <!-- CATEGORY LINKS -->
-    <nav class="category-links">
-        <a href="index.html" class="category-link active">ARCHITECTURE</a>
-        <a href="uiux.html" class="category-link">UI/UX</a>
-        <a href="more.html" class="category-link">MORE</a>
-    </nav>
-
-    <!-- FOOTER -->
-    <!-- <div class="footer container-fluid py-4">
-        <div class="row align-items-end">
-            <div class="col-12">
-                <div class="footer-links d-flex flex-column h-100 justify-content-end">
-                    <h4><a href="https://www.linkedin.com/in/farah-daveau/" class="footer-link">linkedin</a></h4>
-                    <h4><a href="https://www.instagram.com/designsby.farah/" class="footer-link">instagram</a></h4>
-                    <h4>Custom encoded html / css / javascript</h4>
-                    <h4>© Farah Daveau</h4>
-                </div>
-            </div>
-        </div>
-    </div> -->
-
-        <script>
-            (function() {
-                function initCarousel() {
-                    var section = document.getElementById('projects');
-                    if (!section) return;
-                    var viewport = section.querySelector('.projects-carousel-viewport');
-                    var track = section.querySelector('.projects-carousel-track');
-                    if (!viewport || !track) return;
-        
-                    var translateX = 0;
-                    var maxScroll = 0;
-                    var speed = 1.2;
-        
-                    function updateMaxScroll() {
-                        maxScroll = Math.max(0, track.scrollWidth - viewport.offsetWidth);
-                    }
-        
-                    function onWheel(e) {
-                        if (!viewport.contains(e.target) && !viewport.isSameNode(e.target)) return;
-                        var delta = e.deltaX;
-                        if (e.deltaMode === 1) delta *= 40;
-                        if (e.deltaMode === 2) delta *= 120;
-                        if (delta === 0) return;
-                        updateMaxScroll();
-                        if (maxScroll <= 0) return;
-                        e.preventDefault();
-                        e.stopPropagation();
-                        translateX -= delta * speed;
-                        translateX = Math.min(0, Math.max(-maxScroll, translateX));
-                        track.style.transform = 'translateX(' + translateX + 'px)';
-                    }
-        
-                    var touchStartX = 0;
-                    var touchStartTranslate = 0;
-                    function onTouchStart(e) {
-                        if (!e.touches.length) return;
-                        touchStartX = e.touches[0].clientX;
-                        touchStartTranslate = translateX;
-                    }
-                    function onTouchMove(e) {
-                        if (!e.touches.length || maxScroll <= 0) return;
-                        var x = e.touches[0].clientX;
-                        var delta = x - touchStartX;
-                        translateX = Math.min(0, Math.max(-maxScroll, touchStartTranslate + delta));
-                        track.style.transform = 'translateX(' + translateX + 'px)';
-                        if (Math.abs(delta) > 5) e.preventDefault();
-                    }
-                    function onTouchEnd() {
-                        touchStartX = 0;
-                        touchStartTranslate = translateX;
-                    }
-        
-                    window.addEventListener('resize', updateMaxScroll);
-                    updateMaxScroll();
-                    viewport.addEventListener('wheel', onWheel, { passive: false, capture: true });
-                    viewport.addEventListener('touchstart', onTouchStart, { passive: true });
-                    viewport.addEventListener('touchmove', onTouchMove, { passive: false });
-                    viewport.addEventListener('touchend', onTouchEnd, { passive: true });
-                    viewport.addEventListener('touchcancel', onTouchEnd, { passive: true });
-        
-                    track.style.transform = 'translateX(0)';
-                }
-        
-                if (document.readyState === 'loading') {
-                    document.addEventListener('DOMContentLoaded', initCarousel);
-                } else {
-                    initCarousel();
-                }
-            })();
-        </script>
-    </body>
-
+    <style>
+        html, body {
+            margin: 0;
+            height: 100%;
+            background: #ffffff;
+        }
+        body {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Manrope', sans-serif;
+            -webkit-font-smoothing: antialiased;
+        }
+        .maintenance {
+            text-align: center;
+            padding: 0 24px;
+            transform: translateY(-17vh);
+            animation: fade-in 1.2s ease-out both;
+        }
+        .maintenance img {
+            width: 44px;
+            height: auto;
+            display: block;
+            margin: 0 auto 28px;
+        }
+        .maintenance p {
+            margin: 0;
+            color: #808181;
+            font-size: 15px;
+            font-weight: 400;
+            line-height: 1.45;
+        }
+        @keyframes fade-in {
+            from { opacity: 0; }
+            to   { opacity: 1; }
+        }
+        @media (prefers-reduced-motion: reduce) {
+            .maintenance { animation: none; }
+        }
+    </style>
+</head>
+<body>
+    <main class="maintenance">
+        <img src="Resume-Logo.png" alt="Farah Daveau logo">
+        <p>This website is currently under maintenance.<br>New exciting projects coming soon!</p>
+    </main>
+</body>
 </html>
